@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Mechanical Design Engineering Portfolio – Vasu Deva Reddy Tatireddy</title>
+
+<style>
+    body {
+        font-family: "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+        margin: 0;
+        padding: 0;
+        background: #f7f7f7;
+        color: #222;
+        line-height: 1.6;
+    }
+
+    .container {
+        width: 85%;
+        max-width: 1100px;
+        margin: auto;
+        background: white;
+        padding: 40px 60px;
+        box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    h1, h2, h3 {
+        font-weight: 600;
+        color: #003366;
+        margin-bottom: 10px;
+    }
+
+    h1 {
+        font-size: 36px;
+        border-bottom: 3px solid #003366;
+        padding-bottom: 10px;
+        margin-bottom: 30px;
+    }
+
+    h2 {
+        font-size: 26px;
+        margin-top: 40px;
+    }
+
+    h3 {
+        font-size: 20px;
+        margin-top: 25px;
+    }
+
+    .section {
+        margin-bottom: 40px;
+    }
+
+    .two-column {
+        display: flex;
+        gap: 40px;
+    }
+
+    .column {
+        flex: 1;
+    }
+
+    .highlight-box {
+        background: #e9f1fb;
+        border-left: 5px solid #003366;
+        padding: 15px 20px;
+        margin: 20px 0;
+    }
+
+    .image-box {
+        border: 1px solid #ccc;
+        padding: 10px;
+        margin: 15px 0;
+        background: #fafafa;
+        text-align: center;
+        font-size: 14px;
+        color: #555;
+    }
+
+    ul {
+        margin-top: 5px;
+    }
+
+    .footer {
+        text-align: center;
+        margin-top: 60px;
+        font-size: 14px;
+        color: #777;
+    }
+</style>
+</head>
+
+<body>
+<div class="container">
+
+<h1>Mechanical Design Engineering Portfolio<br>Vasu Deva Reddy Tatireddy</h1>
+
+<div class="section">
+<h2>Professional Summary</h2>
+<p>
+Mechanical Design Engineer with 15+ years of experience delivering end‑to‑end mechanical solutions across semiconductor, oil & gas, aerospace, defense, and industrial sectors. 
+Specialized in machine design, precision assemblies, GD&T, tolerance analysis, HPHT tool design, and full lifecycle ownership from concept to commissioning.
+</p>
+</div>
+
+<div class="section">
+<h2>About Me</h2>
+<div class="highlight-box">
+I thrive on solving complex engineering problems through analytical design, high‑precision CAD modeling, structured documentation, and hands‑on testing. 
+My work spans HPHT downhole tools, semiconductor lithography modules, defense actuators, and industrial switchgear.
+</div>
+</div>
+
+<div class="section">
+<h2>Core Competencies</h2>
+<div class="two-column">
+    <div class="column">
+        <h3>Mechanical Design & Automation</h3>
+        <ul>
+            <li>Mechanisms, actuators, enclosures</li>
+            <li>Pneumatics, linear motion, gearboxes</li>
+            <li>Electromechanical integration</li>
+        </ul>
+
+        <h3>Analysis & Validation</h3>
+        <ul>
+            <li>Structural & vibration analysis</li>
+            <li>Pressure & seal integrity</li>
+            <li>Engineering calculations</li>
+        </ul>
+    </div>
+
+    <div class="column">
+        <h3>CAD & Documentation</h3>
+        <ul>
+            <li>SolidWorks, NX, Creo, CATIA</li>
+            <li>GD&T, tolerance stack‑ups</li>
+            <li>BOMs, ECN/ECO workflows</li>
+        </ul>
+
+        <h3>Manufacturing & Field Support</h3>
+        <ul>
+            <li>DFM/DFA, machining, fixtures</li>
+            <li>Assembly, debug, commissioning</li>
+            <li>Supplier & cross‑functional collaboration</li>
+        </ul>
+    </div>
+</div>
+</div>
+
+<div class="section">
+<h2>Flagship Engineering Projects</h2>
+
+<h3>Automated Flow‑Control Mechanism (Intelligent Completions)</h3>
+<p><strong>Challenge:</strong> Manual systems required automation for remote operation.<br>
+<strong>Actions:</strong> Designed electromechanical mechanisms, performed tolerance analysis, created drawings & BOMs.<br>
+<strong>Impact:</strong> Enabled automated intelligent completions, improving reliability and reducing intervention time.</p>
+
+<h3>HPHT Completion Tools (Energy Sector)</h3>
+<p><strong>Challenge:</strong> Tools needed to meet strict HPHT requirements.<br>
+<strong>Actions:</strong> Designed sliding sleeves, mandrels, nipples; performed structural & seal‑integrity analysis.<br>
+<strong>Impact:</strong> Delivered globally deployed high‑reliability tools.</p>
+
+<h3>Semiconductor Lithography Mechanical Modules</h3>
+<p><strong>Challenge:</strong> High‑precision modules required design changes without performance impact.<br>
+<strong>Actions:</strong> Executed ECNs, updated CAD models, validated manufacturability.<br>
+<strong>Impact:</strong> Released numerous updates with zero production delays.</p>
+
+<h3>Defense Actuator & Cooling Plate Development</h3>
+<p><strong>Challenge:</strong> Required robust design under vibration & thermal loads.<br>
+<strong>Actions:</strong> Designed actuator housings, cooling plates; performed vibration analysis.<br>
+<strong>Impact:</strong> Passed qualification testing and integrated into defense platforms.</p>
+
+</div>
+
+<div class="section">
+<h2>Product Cross‑Sections & Tool Illustrations<br><span style="font-size:16px; color:#666;">(Public Sales Brochure Images)</span></h2>
+
+<div class="image-box">
+<strong>Insert Sliding Sleeve Image Here</strong><br>
+<em>Public brochure cross‑section of a sliding sleeve showing housing, sleeve mandrel, and flow ports.</em>
+</div>
+
+<div class="image-box">
+<strong>Insert Dual Packer Image Here</strong><br>
+<em>Public brochure cross‑section showing sealing elements, slips, mandrel, and compression system.</em>
+</div>
+
+<div class="image-box">
+<strong>Insert Metal‑to‑Metal Seal Stack Image Here</strong><br>
+<em>Public brochure illustration of a metal‑to‑metal seal stack with energizing rings and seal lips.</em>
+</div>
+
+</div>
+
+<div class="section">
+<h2>Evidence of Excellence</h2>
+<ul>
+    <li>Designed high‑precision mechanical systems for demanding environments</li>
+    <li>Applied engineering calculations and structured analysis to justify design decisions</li>
+    <li>Created clean, complete drawing packages with GD&T and BOMs</li>
+    <li>Supported manufacturing through DFM/DFA and fixture design</li>
+    <li>Debugged and commissioned systems hands‑on</li>
+    <li>Delivered under aggressive timelines</li>
+    <li>Led cross‑functional collaboration across engineering, manufacturing, and suppliers</li>
+</ul>
+</div>
+
+<div class="footer">
+    © Portfolio – Vasu Deva Reddy Tatireddy<br>
+    Wilton, CT • vasdevtr@gmail.com • +1 203‑807‑2877
+</div>
+
+</div>
+</body>
+</html>
